@@ -1,0 +1,52 @@
+/* Le Trait — français (langue de référence) */
+"app.name" = "Le Trait";
+"tab.atelier" = "Atelier";
+"tab.library" = "Recueil";
+
+"studio.title" = "Atelier";
+"studio.retrace" = "Retracer";
+"studio.tracing" = "Tracé en cours…";
+"studio.import" = "Photo";
+"studio.sample" = "Exemple";
+"studio.export" = "Exporter";
+"studio.save" = "Enregistrer";
+"studio.reset" = "Réinitialiser";
+"studio.stats" = "%d traits · %@ de course";
+
+"ctrl.section.trace" = "Détection";
+"ctrl.section.clean" = "Nettoyage";
+"ctrl.section.line" = "Le trait";
+"ctrl.section.color" = "Papier & encre";
+"ctrl.detail" = "Détail";
+"ctrl.threshold" = "Seuil";
+"ctrl.contrast" = "Contraste";
+"ctrl.blur" = "Flou";
+"ctrl.edge" = "Contours";
+"ctrl.invert" = "Inverser";
+"ctrl.minlen" = "Longueur min.";
+"ctrl.simplify" = "Simplification";
+"ctrl.smooth" = "Lissage";
+"ctrl.continuous" = "Ligne continue";
+"ctrl.continuous.help" = "Relie tous les contours en un seul trait — pour le traceur à plume.";
+"ctrl.weight" = "Épaisseur";
+"ctrl.paper" = "Papier";
+"ctrl.ink" = "Encre";
+
+"export.title" = "Exporter";
+"export.format" = "Format";
+"export.paper" = "Feuille";
+"export.margin" = "Marge";
+"export.paperrect" = "Fond papier";
+"export.go" = "Générer et partager";
+"export.svg.note" = "SVG vectoriel aux dimensions réelles — traceur, brodeuse, pochoir de tatouage.";
+
+"lib.empty.title" = "Aucun tracé enregistré";
+"lib.empty.body" = "Retracez une photo dans l'Atelier, puis enregistrez-la ici.";
+"lib.open" = "Ouvrir";
+"lib.delete" = "Supprimer";
+"lib.contours" = "%d traits";
+
+"save.title" = "Titre du tracé";
+"save.placeholder" = "Nature morte au vase";
+"save.cancel" = "Annuler";
+"save.confirm" = "Enregistrer";

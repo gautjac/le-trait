@@ -1,0 +1,52 @@
+/* Le Trait — English */
+"app.name" = "Le Trait";
+"tab.atelier" = "Studio";
+"tab.library" = "Collection";
+
+"studio.title" = "Studio";
+"studio.retrace" = "Re-trace";
+"studio.tracing" = "Tracing…";
+"studio.import" = "Photo";
+"studio.sample" = "Sample";
+"studio.export" = "Export";
+"studio.save" = "Save";
+"studio.reset" = "Reset";
+"studio.stats" = "%d strokes · %@ travel";
+
+"ctrl.section.trace" = "Detection";
+"ctrl.section.clean" = "Cleanup";
+"ctrl.section.line" = "The line";
+"ctrl.section.color" = "Paper & ink";
+"ctrl.detail" = "Detail";
+"ctrl.threshold" = "Threshold";
+"ctrl.contrast" = "Contrast";
+"ctrl.blur" = "Blur";
+"ctrl.edge" = "Edges";
+"ctrl.invert" = "Invert";
+"ctrl.minlen" = "Min length";
+"ctrl.simplify" = "Simplify";
+"ctrl.smooth" = "Smooth";
+"ctrl.continuous" = "Continuous line";
+"ctrl.continuous.help" = "Joins every contour into one stroke — for the pen plotter.";
+"ctrl.weight" = "Weight";
+"ctrl.paper" = "Paper";
+"ctrl.ink" = "Ink";
+
+"export.title" = "Export";
+"export.format" = "Format";
+"export.paper" = "Sheet";
+"export.margin" = "Margin";
+"export.paperrect" = "Paper fill";
+"export.go" = "Generate & share";
+"export.svg.note" = "True-dimension vector SVG — plotter, embroidery, tattoo stencil.";
+
+"lib.empty.title" = "No saved traces yet";
+"lib.empty.body" = "Trace a photo in the Studio, then save it here.";
+"lib.open" = "Open";
+"lib.delete" = "Delete";
+"lib.contours" = "%d strokes";
+
+"save.title" = "Trace title";
+"save.placeholder" = "Still life with vase";
+"save.cancel" = "Cancel";
+"save.confirm" = "Save";

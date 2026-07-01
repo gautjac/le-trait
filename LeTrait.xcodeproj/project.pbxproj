@@ -1,0 +1,552 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		004DEEE87F4478B1AC3CA34C /* ContourTracer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 342CD8EDE8081F1ADB5E0F6E /* ContourTracer.swift */; };
+		3407A0531405002B55BF1244 /* StudioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1122950D52CBAC8AAA82335 /* StudioView.swift */; };
+		3DAD4C67746D8D15FBA9ECC1 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0ECF67DE674C94350CE20E2D /* LibraryView.swift */; };
+		515DD162A2BC247E0EA3758C /* SampleImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17A576F51DBB9FDDE5F1A251 /* SampleImage.swift */; };
+		56D20F6CC7AF55D3911CE81D /* StrokeOrderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B733587B213CF3DB9177C8 /* StrokeOrderer.swift */; };
+		62333E313D68BBC327468580 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B914A292A36CB68755FF6B1 /* Theme.swift */; };
+		926FE87AAB0D2FCC3A0345E6 /* Loc.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8BDF7FB47DFFD3DE7967B1D /* Loc.swift */; };
+		968178E0B0AB9E13962B4908 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 4C87CCC4D21FA6F51C8C908C /* Localizable.strings */; };
+		A4554A216F2FCC4205370103 /* ExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 768FC9E9A0FFC6191A0558EA /* ExportView.swift */; };
+		AE35793DD0537CCD040E5877 /* Controls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D21CFBF1162881F3ED2ACF8 /* Controls.swift */; };
+		BD75E27D0940D9C0FFF7ECBD /* StudioModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 163F70A7EE7EB1CBE471A6F5 /* StudioModel.swift */; };
+		BEA97C9FE73ED464548148D8 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02F2F09059EA5DBB277140EB /* RootView.swift */; };
+		BFB3CDAC19002D048A47CE08 /* TracePreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F2E1FA91D37B60E977FEBCD /* TracePreview.swift */; };
+		C58304035C2CF70AC16AD3FC /* TraitEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 634AA4A2663269E88A49E7A9 /* TraitEngineTests.swift */; };
+		D5B7C5EFF926DC5A1A43855F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3D2D5114191C29208C20A02C /* Assets.xcassets */; };
+		E77D38C19840165B2D81DCC1 /* TraitProject.swift in Sources */ = {isa = PBXBuildFile; fileRef = 990C243FB9E94EEAF42C630D /* TraitProject.swift */; };
+		EA07A8B0100B8720DA98FE81 /* Geometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2640374D4176B341C8702ABA /* Geometry.swift */; };
+		EC35AC5CC30708485F3148A3 /* LeTraitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71C06B5611FED78918709AFB /* LeTraitApp.swift */; };
+		F724ED1BA9FD02150784067E /* TraitExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55FAF0932E9DF5E47657B6AA /* TraitExporter.swift */; };
+		FCC8F5F93E7CF4BA978F87AA /* PhotoPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BC20DBECCC67F3835F0568D /* PhotoPicker.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CED1E2DF90D23E14C5181B41 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 772F0487392B574775F6E504 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 877E9B3E781A6C0507091F45;
+			remoteInfo = LeTrait;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		02F2F09059EA5DBB277140EB /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		0B336904F7E820DD189E7154 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/Localizable.strings; sourceTree = "<group>"; };
+		0ECF67DE674C94350CE20E2D /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		163F70A7EE7EB1CBE471A6F5 /* StudioModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioModel.swift; sourceTree = "<group>"; };
+		17A576F51DBB9FDDE5F1A251 /* SampleImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleImage.swift; sourceTree = "<group>"; };
+		2640374D4176B341C8702ABA /* Geometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Geometry.swift; sourceTree = "<group>"; };
+		30B733587B213CF3DB9177C8 /* StrokeOrderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrokeOrderer.swift; sourceTree = "<group>"; };
+		342CD8EDE8081F1ADB5E0F6E /* ContourTracer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContourTracer.swift; sourceTree = "<group>"; };
+		3D2D5114191C29208C20A02C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		55FAF0932E9DF5E47657B6AA /* TraitExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TraitExporter.swift; sourceTree = "<group>"; };
+		5D21CFBF1162881F3ED2ACF8 /* Controls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Controls.swift; sourceTree = "<group>"; };
+		634AA4A2663269E88A49E7A9 /* TraitEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TraitEngineTests.swift; sourceTree = "<group>"; };
+		70FC91F9ADBCE79CDFFBEFEC /* LeTraitTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LeTraitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		71C06B5611FED78918709AFB /* LeTraitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeTraitApp.swift; sourceTree = "<group>"; };
+		768FC9E9A0FFC6191A0558EA /* ExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportView.swift; sourceTree = "<group>"; };
+		8B914A292A36CB68755FF6B1 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		8F2E1FA91D37B60E977FEBCD /* TracePreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TracePreview.swift; sourceTree = "<group>"; };
+		93B6AADCF11106492B9F5699 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		990C243FB9E94EEAF42C630D /* TraitProject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TraitProject.swift; sourceTree = "<group>"; };
+		9B4F1CE8F58859F38C4ED16E /* LeTrait.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LeTrait.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9BC20DBECCC67F3835F0568D /* PhotoPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoPicker.swift; sourceTree = "<group>"; };
+		E1122950D52CBAC8AAA82335 /* StudioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioView.swift; sourceTree = "<group>"; };
+		F0CE487DD9E381EBFB6EC128 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F8BDF7FB47DFFD3DE7967B1D /* Loc.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Loc.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2CC6F821E2F1AE2059C9E7A1 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				71C06B5611FED78918709AFB /* LeTraitApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		2EBC01279231DC8D3FD9AB3C /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				5D21CFBF1162881F3ED2ACF8 /* Controls.swift */,
+				768FC9E9A0FFC6191A0558EA /* ExportView.swift */,
+				0ECF67DE674C94350CE20E2D /* LibraryView.swift */,
+				9BC20DBECCC67F3835F0568D /* PhotoPicker.swift */,
+				02F2F09059EA5DBB277140EB /* RootView.swift */,
+				E1122950D52CBAC8AAA82335 /* StudioView.swift */,
+				8F2E1FA91D37B60E977FEBCD /* TracePreview.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		3519CEA4000761D236059AD4 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				2CC6F821E2F1AE2059C9E7A1 /* App */,
+				9F882BA76237545C0F30EE15 /* Design */,
+				ACE1A36728E12F626004336B /* Engine */,
+				F5FFF16F98799A0ECA188AA7 /* Models */,
+				8CEFBD2706FEC4D883D449E2 /* Resources */,
+				2EBC01279231DC8D3FD9AB3C /* Views */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		4EB16B99CA7AA63DF73C0746 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9B4F1CE8F58859F38C4ED16E /* LeTrait.app */,
+				70FC91F9ADBCE79CDFFBEFEC /* LeTraitTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8CEFBD2706FEC4D883D449E2 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				4C87CCC4D21FA6F51C8C908C /* Localizable.strings */,
+				3D2D5114191C29208C20A02C /* Assets.xcassets */,
+				F0CE487DD9E381EBFB6EC128 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		9F882BA76237545C0F30EE15 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				8B914A292A36CB68755FF6B1 /* Theme.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		ACE1A36728E12F626004336B /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				342CD8EDE8081F1ADB5E0F6E /* ContourTracer.swift */,
+				2640374D4176B341C8702ABA /* Geometry.swift */,
+				17A576F51DBB9FDDE5F1A251 /* SampleImage.swift */,
+				30B733587B213CF3DB9177C8 /* StrokeOrderer.swift */,
+				55FAF0932E9DF5E47657B6AA /* TraitExporter.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		B35643990973F4DA15D32ED4 = {
+			isa = PBXGroup;
+			children = (
+				3519CEA4000761D236059AD4 /* Sources */,
+				F2265FA0A3206C43686A7B93 /* Tests */,
+				4EB16B99CA7AA63DF73C0746 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F2265FA0A3206C43686A7B93 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				634AA4A2663269E88A49E7A9 /* TraitEngineTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		F5FFF16F98799A0ECA188AA7 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F8BDF7FB47DFFD3DE7967B1D /* Loc.swift */,
+				163F70A7EE7EB1CBE471A6F5 /* StudioModel.swift */,
+				990C243FB9E94EEAF42C630D /* TraitProject.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		877E9B3E781A6C0507091F45 /* LeTrait */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D8C96A91E9DA0D6CC639482A /* Build configuration list for PBXNativeTarget "LeTrait" */;
+			buildPhases = (
+				DDD2F86428AFC864E05AA4FD /* Sources */,
+				1D79B9C060F502F26F715865 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LeTrait;
+			packageProductDependencies = (
+			);
+			productName = LeTrait;
+			productReference = 9B4F1CE8F58859F38C4ED16E /* LeTrait.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F7BBC40C77B2C8531E797741 /* LeTraitTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ACF59070B2E2541EF2F65B10 /* Build configuration list for PBXNativeTarget "LeTraitTests" */;
+			buildPhases = (
+				FBAA3B010CE78663B6926F42 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				259DADB99207E3D6CDAF49EF /* PBXTargetDependency */,
+			);
+			name = LeTraitTests;
+			packageProductDependencies = (
+			);
+			productName = LeTraitTests;
+			productReference = 70FC91F9ADBCE79CDFFBEFEC /* LeTraitTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		772F0487392B574775F6E504 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					877E9B3E781A6C0507091F45 = {
+						DevelopmentTeam = 9WZ66DZ69J;
+						ProvisioningStyle = Automatic;
+					};
+					F7BBC40C77B2C8531E797741 = {
+						DevelopmentTeam = 9WZ66DZ69J;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 28193236E60F78B98D6ED1D6 /* Build configuration list for PBXProject "LeTrait" */;
+			developmentRegion = fr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				fr,
+			);
+			mainGroup = B35643990973F4DA15D32ED4;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4EB16B99CA7AA63DF73C0746 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				877E9B3E781A6C0507091F45 /* LeTrait */,
+				F7BBC40C77B2C8531E797741 /* LeTraitTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1D79B9C060F502F26F715865 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D5B7C5EFF926DC5A1A43855F /* Assets.xcassets in Resources */,
+				968178E0B0AB9E13962B4908 /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DDD2F86428AFC864E05AA4FD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				004DEEE87F4478B1AC3CA34C /* ContourTracer.swift in Sources */,
+				AE35793DD0537CCD040E5877 /* Controls.swift in Sources */,
+				A4554A216F2FCC4205370103 /* ExportView.swift in Sources */,
+				EA07A8B0100B8720DA98FE81 /* Geometry.swift in Sources */,
+				EC35AC5CC30708485F3148A3 /* LeTraitApp.swift in Sources */,
+				3DAD4C67746D8D15FBA9ECC1 /* LibraryView.swift in Sources */,
+				926FE87AAB0D2FCC3A0345E6 /* Loc.swift in Sources */,
+				FCC8F5F93E7CF4BA978F87AA /* PhotoPicker.swift in Sources */,
+				BEA97C9FE73ED464548148D8 /* RootView.swift in Sources */,
+				515DD162A2BC247E0EA3758C /* SampleImage.swift in Sources */,
+				56D20F6CC7AF55D3911CE81D /* StrokeOrderer.swift in Sources */,
+				BD75E27D0940D9C0FFF7ECBD /* StudioModel.swift in Sources */,
+				3407A0531405002B55BF1244 /* StudioView.swift in Sources */,
+				62333E313D68BBC327468580 /* Theme.swift in Sources */,
+				BFB3CDAC19002D048A47CE08 /* TracePreview.swift in Sources */,
+				F724ED1BA9FD02150784067E /* TraitExporter.swift in Sources */,
+				E77D38C19840165B2D81DCC1 /* TraitProject.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FBAA3B010CE78663B6926F42 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C58304035C2CF70AC16AD3FC /* TraitEngineTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		259DADB99207E3D6CDAF49EF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 877E9B3E781A6C0507091F45 /* LeTrait */;
+			targetProxy = CED1E2DF90D23E14C5181B41 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		4C87CCC4D21FA6F51C8C908C /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				93B6AADCF11106492B9F5699 /* en */,
+				0B336904F7E820DD189E7154 /* fr */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		352D4351850EB6D1FB024F32 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = Sources/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jac.LeTrait;
+				PRODUCT_NAME = LeTrait;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		47D6AE1197AA5633994574A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = Sources/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jac.LeTrait;
+				PRODUCT_NAME = LeTrait;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		60C2FC0CBC6CFCCDB19020E9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 9WZ66DZ69J;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		D01BF93AA36B9137B24B644F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 9WZ66DZ69J;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		F61BFA195A445E0F675702E7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jac.LeTrait.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LeTrait.app/LeTrait";
+			};
+			name = Release;
+		};
+		FCAC59DD7BDD9AF7B0261322 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.jac.LeTrait.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LeTrait.app/LeTrait";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		28193236E60F78B98D6ED1D6 /* Build configuration list for PBXProject "LeTrait" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				60C2FC0CBC6CFCCDB19020E9 /* Debug */,
+				D01BF93AA36B9137B24B644F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		ACF59070B2E2541EF2F65B10 /* Build configuration list for PBXNativeTarget "LeTraitTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FCAC59DD7BDD9AF7B0261322 /* Debug */,
+				F61BFA195A445E0F675702E7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D8C96A91E9DA0D6CC639482A /* Build configuration list for PBXNativeTarget "LeTrait" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				352D4351850EB6D1FB024F32 /* Debug */,
+				47D6AE1197AA5633994574A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 772F0487392B574775F6E504 /* Project object */;
+}

@@ -1,0 +1,96 @@
+name: LeTrait
+options:
+  bundleIdPrefix: com.jac
+  deploymentTarget:
+    iOS: "26.0"
+  createIntermediateGroups: true
+  developmentLanguage: fr
+  groupSortPosition: top
+
+# French-first, bilingual FR + EN. fr is the development/fallback language.
+knownRegions:
+  - fr
+  - en
+  - Base
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    # Jac's personal Apple ID team — stable signing identity.
+    DEVELOPMENT_TEAM: "9WZ66DZ69J"
+    CODE_SIGN_STYLE: Automatic
+    GENERATE_INFOPLIST_FILE: NO
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    IPHONEOS_DEPLOYMENT_TARGET: "26.0"
+
+targets:
+  LeTrait:
+    type: application
+    platform: iOS
+    deploymentTarget:
+      iOS: "26.0"
+    sources:
+      - path: Sources
+    info:
+      path: Sources/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: Le Trait
+        CFBundleName: LeTrait
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        CFBundleLocalizations:
+          - fr
+          - en
+        LSApplicationCategoryType: public.app-category.graphics-design
+        NSPhotoLibraryUsageDescription: "Le Trait importe une photo depuis votre photothèque pour la retracer en dessin au trait continu. Les images restent sur l'appareil."
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        "UISupportedInterfaceOrientations~ipad":
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        ITSAppUsesNonExemptEncryption: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.jac.LeTrait
+        PRODUCT_NAME: LeTrait
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_PREVIEWS: YES
+
+  LeTraitTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget:
+      iOS: "26.0"
+    sources:
+      - path: Tests
+    dependencies:
+      - target: LeTrait
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.jac.LeTrait.tests
+        GENERATE_INFOPLIST_FILE: YES
+
+schemes:
+  LeTrait:
+    build:
+      targets:
+        LeTrait: all
+        LeTraitTests: [test]
+    run:
+      config: Debug
+    test:
+      targets:
+        - LeTraitTests
+    archive:
+      config: Release
